@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wrapped with Love</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo-wrap">
+        <img src="images/Frame 427318985.png" alt="Logo" class="logo-img" />
+        <span class="logo-text">Victory Giftings</span>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="contactus.html">Contact us</a></li>
+        <li><a href="aboutus.html">About us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <form class="search-box">
+        <input type="text" placeholder="Search" />
+        <button type="submit">
+          🔍
+        </button>
+      </form>
+      <!-- Header icons (hidden at first) -->
+<div id="userHeader" class="user-header hidden">
+ <!-- Profile icon -->
+<img src="images/Photo by Clem Onojeghuo.png"
+class="icon"
+alt="Profile"
+id="profileIcon" />
+
+<!-- Dropdown menu -->
+<div class="account-dropdown" id="accountDropdown">
+<div class="dropdown-title">My Accounts</div>
+<button class="dropdown-item"  onclick="window.location.href='account.html'">Account Information</button>
+<button class="dropdown-item"  onclick="window.location.href='order.html'">My order</button>
+<button class="dropdown-item" onclick="window.location.href='trackorder.html'">Tracking order</button>
+<button class="dropdown-item"  onclick="window.location.href='password.html'">Password Manager</button>
+<button class="dropdown-item"  onclick="window.location.href='logout.html'">Logout</button>
+</div>
+
+<a href="heart.html">
+  <i class="fa fa-heart icon"></i>
+</a>
+
+  <a href="addtocart.html">
+    <i class="fa fa-shopping-cart icon"></i>
+  </a>
+  <div class="notification-trigger">
+    <i class="fa fa-bell icon" onclick="toggleNotification()"></i>
+  </div>
+  
+  <div id="notifBanner" class="notif-banner">
+    <div class="notif-header">
+      <span>🎁 Order/Delivery Notifications</span>
+      <span class="close-btn" onclick="toggleNotification()">&times;</span>
+    </div>
+    <p>
+      We offer fast and reliable delivery to ensure your gifts arrive fresh, on time, and beautifully packaged. Choose from standard, express, or same-day delivery options at checkout.
+    </p>
+  </div>
+</div>
+
+<!-- Register button (visible at first) -->
+<button class="btn-primary" id="openRegister">Register</button>
+
+<!-- Your existing modal -->
+<div id="registerModal" class="modal-overlay">
+  <div class="modal-box">
+    <span class="modal-close" id="closeRegister">&times;</span>
+    <div class="modal-content-row">
+      <div class="modal-left">
+        <h2>Register Free !</h2>
+        <input type="email" placeholder="Enter your e-mail" class="input" />
+        <input type="password" placeholder="Password" class="input" />
+
+        <button class="login-btn" id="loginBtn">Login</button>
+        <!-- rest of your content -->
+      </div>
+      <div class="modal-right">
+        <img src="images/ChatGPT Image Sep 11, 2025, 11_24_12 AM 2.png" alt="Gifts" />
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <!-- LEFT: image only -->
+      <div class="hero-left">
+        <img src="images/ChatGPT Image Sep 11, 2025, 11_24_12 AM 1.png" alt="Family with gifts" />
+      </div>
+  
+      <!-- RIGHT: content -->
+      <div class="hero-right">
+        <p class="hero-kicker">Wrapped with Love</p>
+        <h1>Wrapped with Love</h1>
+        <p class="hero-text">
+          Every gift tells a story — add your personal touch with thoughtful
+          wrapping and heartfelt notes.
+        </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" onclick="window.location.href='categories.html'">Explore now</a>
+        <a href="#" class="btn-ghost" onclick="window.location.href='contactus.html'">Enquiry</a>
+      </div>
+
+      <div class="hero-rating">
+        <div class="avatars">
+            <img src="images/Group 30710.png" alt="Happy customer" class="avatar-img">
+          </div>
+          
+        <div class="rating-text">
+          <strong>4.9k Ratings+</strong>
+          <span>Trusted by top customers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why">
+    <h2>Why Choose Us</h2>
+    <div class="why-grid">
+      <article class="why-card">
+        <img src="images/Christmas Gift Wrapping Ideas – 18 Creative Ways… 1.png" alt="Curated gifts" />
+        <h3>Curated Gift Collections</h3>
+      </article>
+      <article class="why-card">
+        <img src="images/This Night Lights item by ARTOPSHK has 3088… 2.png" alt="Personalization" />
+        <h3>Personalization options</h3>
+      </article>
+      <article class="why-card">
+        <img src="images/🚚✨ “Fantastic delivery service!” – Manmohan… 2.png" alt="Fast delivery" />
+        <h3>Fast &amp; Reliable Delivery</h3>
+      </article>
+      <article class="why-card">
+        <img src="images/Qr code scanning with characters _ Premium Vector 2.png" alt="Secure payments" />
+        <h3>Easy &amp; Secure Payments</h3>
+      </article>
+    </div>
+  </section>
+  <section class="featured-collections">
+    <h2>Featured collections</h2>
+  
+    <div class="fc-grid">
+      <!-- card 1 -->
+      <article class="fc-card">
+        <img src="images/image 52.png" alt="The Picture Frame set" class="fc-img">
+        <div class="fc-body">
+          <h3>The Picture Frame set</h3>
+          <p>Rs 3,999 Per Package</p>
+          <div class="fc-footer">
+            <button class="btn-shop">Shop now</button>
+            <span class="fc-tag">Customize</span>
+          </div>
+        </div>
+      </article>
+  
+      <!-- duplicate & change image/text for cards 2–4 -->
+      <article class="fc-card">
+        <img src="images/image 53.png" alt="The Picture Frame set" class="fc-img">
+        <div class="fc-body">
+          <h3>The Picture Frame set</h3>
+          <p>Rs 3,999 Per Package</p>
+          <div class="fc-footer">
+            <button class="btn-shop">Shop now</button>
+            <span class="fc-tag">Customize</span>
+          </div>
+        </div>
+      </article>
+  
+      <article class="fc-card">
+        <img src="images/image 52.png" alt="The Picture Frame set" class="fc-img">
+        <div class="fc-body">
+          <h3>The Picture Frame set</h3>
+          <p>Rs 3,999 Per Package</p>
+          <div class="fc-footer">
+            <button class="btn-shop">Shop now</button>
+            <span class="fc-tag">Customize</span>
+          </div>
+        </div>
+      </article>
+  
+      <article class="fc-card">
+        <img src="images/image 52.png" alt="The Picture Frame set" class="fc-img">
+        <div class="fc-body">
+          <h3>The Picture Frame set</h3>
+          <p>Rs 3,999 Per Package</p>
+          <div class="fc-footer">
+            <button class="btn-shop">Shop now</button>
+            <span class="fc-tag">Customize</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- OFFER SECTION -->
+<section class="offer-section">
+  <div class="offer-inner">
+    <div class="offer-header">
+      <div class="offer-text">
+        <p class="offer-subtitle"><b>Special offer &amp; discounts</b></p>
+        <h2 class="offer-main">
+          <span class="offer-animate">OFF SEASON</span>
+          <span class="highlight offer-animate">COLLECTIONS</span>
+          <span class="offer-animate">GET</span>
+          <span class="percent offer-animate">30%</span>
+        </h2>
+        
+        <h3 class="offer-title">
+          "Unwrap the Joy – Special Offers Just for You!"
+        </h3>
+        <p class="offer-desc">
+          Celebrate every moment with thoughtful gifts at irresistible prices.
+          Discover handpicked treasures for every occasion – now on
+          limited-time discount!
+        </p>
+      </div>
+
+      <div class="offer-badge">
+        <div class="badge-circle">
+          <img src="images/image 8.png" alt="Special Offer" class="badge-image">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <h3 class="faq-heading">Frequently Asked Questions</h3>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>1. What types of gifts do you offer?</span>
+        <span class="faq-icon">&#9662;</span>
+      </button>
+      <div class="faq-answer">
+        We offer a wide range of gifts for all occasions—birthdays,
+        anniversaries, weddings, corporate events, and more.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>2. Do you offer gift wrapping or personalized messages?</span>
+        <span class="faq-icon">&#9662;</span>
+      </button>
+      <div class="faq-answer">
+        Yes, we provide free gift wrapping and the option to add a personalized
+        message to every order.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>3. How long does delivery take?</span>
+        <span class="faq-icon">&#9662;</span>
+      </button>
+      <div class="faq-answer">
+        Delivery usually takes 3–7 business days, with express options
+        available for faster shipping.
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo & Social -->
+    <div class="footer-section footer-logo">
+      <img src="images/Frame 427318985.png" alt="Footer Logo" class="blink">
+      <span class="logo-text"><b>Victory Giftingsb></b></span>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-section">
+      <h4>Customer Service</h4>
+      <a href="#">My Account</a>
+      <a href="#">Checkup</a>
+      <a href="#">FAQ</a>
+      <a href="#">Return</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Company</h4>
+      <a href="#">About us</a>
+      <a href="#">Blogs</a>
+      <a href="#">Contact us</a>
+      <a href="#">Career</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Our Information</h4>
+      <a href="#">Privacy</a>
+      <a href="#">Terms & Condition</a>
+      <a href="#">Customer Feedback</a>
+    </div>
+
+    <!-- Contact Details -->
+    <div class="footer-section footer-contact">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12, North City-001</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Giftev. Co | All rights reserved.</p>
+    <p>Terms & Condition / Privacy Policy</p>
+  </div>
+</footer>
+
+
+
+  <script>
+    // script.js
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // mobile menu
+      const toggle = document.querySelector(".menu-toggle");
+      const nav = document.querySelector(".nav");
+      toggle.addEventListener("click", () => {
+        nav.classList.toggle("open");
+      });
+    
+      // modal + header icons logic
+      const openBtn    = document.getElementById("openRegister");
+      const closeBtn   = document.getElementById("closeRegister");
+      const modal      = document.getElementById("registerModal");
+      const loginBtn   = document.getElementById("loginBtn");
+      const userHeader = document.getElementById("userHeader");
+    
+      // safety checks (optional but good)
+      if (!openBtn || !closeBtn || !modal || !loginBtn || !userHeader) {
+        console.error("Some elements not found, check your IDs.");
+        return;
+      }
+    
+      // open modal
+      openBtn.addEventListener("click", () => {
+        modal.style.display = "flex";
+      });
+    
+      // close modal by X
+      closeBtn.addEventListener("click", () => {
+        modal.style.display = "none";
+      });
+    
+      // close modal by clicking outside
+      window.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.style.display = "none";
+        }
+      });
+    
+      // after Login: hide modal + Register, show icons
+      loginBtn.addEventListener("click", () => {
+        modal.style.display = "none";          // close popup
+        openBtn.classList.add("hidden");       // hide Register button
+        userHeader.classList.remove("hidden");// show profile/cart/bell
+      });
+    });
+   
+  //click image profile
+      const profileIcon = document.getElementById("profileIcon");
+      const accountDropdown = document.getElementById("accountDropdown");
+    
+      // toggle when clicking icon
+      profileIcon.addEventListener("click", function (e) {
+        e.stopPropagation();
+        accountDropdown.classList.toggle("open");
+      });
+    
+      // close when clicking outside
+      document.addEventListener("click", function (e) {
+        if (!accountDropdown.contains(e.target)) {
+          accountDropdown.classList.remove("open");
+        }
+      });
+     //notification message
+        function toggleNotification() {
+          const banner = document.getElementById("notifBanner");
+          // This toggles the 'show' class on and off
+          banner.classList.toggle("show");
+        }
+     
+    
+
+  </script>
+</body>
+</html>
